@@ -28,4 +28,11 @@ This is a simple **Library Management System** built using **Java** and **Object
 
 ## 📂 Project Structure
 
+LibraryManagementSystem/
+│
+├── Book.java 
+├── User.java 
+├── Library.java 
+└── Main.java 
+
 
